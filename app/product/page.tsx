@@ -1,7 +1,7 @@
-function Product() {
+function ProductList() {
   return (
-    <div>Product page</div>
+    <div>Product List page</div>
   )
 }
 
-export default Product
+export default ProductList

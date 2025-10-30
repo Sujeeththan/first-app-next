@@ -1,6 +1,10 @@
 function ProductView() {
+  let age: number;
+  age = 24;
   return (
-    <div>Product View By ID</div>
+    <div>
+      <p>Age:{age}</p>
+    </div>
   )
 }
 
